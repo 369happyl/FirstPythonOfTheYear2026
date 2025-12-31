@@ -1,1 +1,73 @@
-429: Too Many Requests
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Primeiro Código 2026</title>
+    <style>
+        body {
+            background-color: white;
+            font-family: monospace;
+            padding: 20px;
+            color: black;
+        }
+        h1 {
+            color: black;
+        }
+        pre {
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+        .comment { color: grey; }
+        .keyword { color: #0000FF; font-weight: bold; }
+        .string { color: #A31515; }
+        .number { color: #098658; }
+    </style>
+</head>
+<body>
+    <h1>1/1/2026 UTC+14</h1>
+    <pre>
+<span class="keyword">import</span> time
+<span class="keyword">import</span> random
+<span class="keyword">import</span> sys
+
+secret = <span class="number">20260101</span>
+
+<span class="comment"># Lucas, 12/31/2025, UTC+14 — first for _ in range of the year</span>
+<span class="keyword">while</span> <span class="keyword">True</span>:
+    oop = <span class="keyword">input</span>('  &gt;  ')
+
+    <span class="keyword">if</span> 'go' <span class="keyword">in</span> oop:
+        <span class="keyword">print</span>('iniciando 2026...')
+        time.sleep(<span class="number">2</span>)
+        <span class="keyword">print</span>('\033[91m 2026 iniciado, primeiro código lançado po \033[0m')
+        time.sleep(<span class="number">1.5</span>)
+
+        newyear = [
+            '\033[91m feliz ano novo \033[0m',
+            '\033[96m feliz 2026 \033[0m',
+            '\033[94m primeiro código do ano \033[0m',
+            '\033[34m feliz ano novo de quiribati \033[0m',
+            '\033[91m 2026, 2026, 2026 \033[0m'
+        ]
+
+        <span class="keyword">for</span> _ <span class="keyword">in</span> <span class="number">range</span>(2027):
+            <span class="keyword">print</span>(
+                '\033[92m primeiro código de 2026 fuso de quiribati \033[0m'
+                '\033[93m 1/1/2026 00:00 UTC+14 \033[0m'
+            )
+            <span class="keyword">print</span>('\033[94m feliz ano novo \033[0m')
+            <span class="keyword">print</span>('\033[95m feliz 2026 \033[0m')
+            <span class="keyword">print</span>(random.choice(newyear))
+            sys.stdout.write('year \033[92m 2026 \033[0m\n')
+            time.sleep(<span class="number">1.5</span>)
+
+        <span class="keyword">print</span>('\033[34m a liberdade é a capacidade de obedecer a si mesmo. \033[0m')
+        <span class="keyword">print</span>('\033[91m código simples e comemorativo em python, ano 2026, tenha um bom ano.\033[0m')
+        <span class="keyword">break</span>
+
+<span class="comment"># written at UTC+14, made for Lucas 13 years old.</span>
+    </pre>
+</body>
+</html>
